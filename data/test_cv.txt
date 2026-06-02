@@ -1,0 +1,4 @@
+John Smith
+Current Role: Senior Python Developer
+Experience: 5 years
+Skills: Python, SQL, Azure
